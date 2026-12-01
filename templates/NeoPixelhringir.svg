@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="NeoPixelhringir.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.35149993"
+     inkscape:cx="1567.5679"
+     inkscape:cy="547.65303"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     showguides="true" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550002;stroke-linecap:round;stroke-dasharray:none"
+       id="circle8"
+       cx="239.46089"
+       cy="231.66457"
+       r="38.724998" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="circle9"
+       cx="239.46089"
+       cy="231.66457"
+       r="47.724998" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect10"
+       width="1.45"
+       height="17.22156"
+       x="238.73592"
+       y="181.80626" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round;stroke-dasharray:none"
+       id="rect11"
+       width="109.45"
+       height="109.45"
+       x="184.73592"
+       y="176.93958" />
+    <path
+       d="m -15.672194,181.87129 v 9.00358 c -20.42643,0.64633 -36.83459,17.05449 -37.48091,37.48092 h -9.00359 c 0.652,-25.39771 21.08679,-45.8325 46.4845,-46.4845 z m 2.44998,0 c 25.39751,0.65227 45.832,21.08698 46.48399,46.4845 h -9.00359 c -0.64631,-20.42624 -17.05417,-36.83433 -37.4804,-37.48092 z m -48.93448,48.93448 h 9.00359 c 0.64659,20.42623 17.05467,36.83409 37.48091,37.4804 v 9.00358 c -25.39751,-0.65199 -45.83223,-21.08647 -46.4845,-46.48398 z m 86.41488,0 h 9.00359 c -0.65226,25.39732 -21.08667,45.83172 -46.48399,46.48398 v -9.00358 c 20.42604,-0.64658 36.83382,-17.05436 37.4804,-37.4804 z"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       id="path14"
+       sodipodi:nodetypes="cccccccccccccccccccc" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="rect13"
+       width="1.449999"
+       height="18.280893"
+       x="230.93956"
+       y="-289.34085"
+       transform="rotate(90)" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550002;stroke-linecap:round;stroke-dasharray:none"
+       id="circle18"
+       cx="237.56148"
+       cy="338.04312"
+       r="26.224998" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="circle19"
+       cx="237.56148"
+       cy="338.04312"
+       r="35.724998" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect19"
+       width="2.45"
+       height="17.22156"
+       x="236.33644"
+       y="301.6524" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round;stroke-dasharray:none"
+       id="rect20"
+       width="79.450005"
+       height="79.450005"
+       x="197.93111"
+       y="298.68063" />
+    <path
+       d="m -11.483114,302.37995 v 9.50743 c -13.52093,0.63216 -24.33944,11.45067 -24.9716,24.9716 h -9.50743 c 0.64394,-18.76904 15.70999,-33.83509 34.47903,-34.47903 z m 2.44998,0 c 18.76904,0.64394 33.83509,15.70999 34.47903,34.47903 h -9.50794 c -0.63213,-13.52075 -11.45035,-24.33919 -24.97109,-24.9716 z m -36.92901,36.92901 h 9.50743 c 0.63242,13.52073 11.45086,24.33895 24.9716,24.97108 v 9.50743 c -18.76885,-0.64393 -33.83482,-15.70967 -34.47903,-34.47851 z m 61.9001,0 h 9.50794 c -0.64421,18.76884 -15.71018,33.83458 -34.47903,34.47851 v -9.50743 c 13.52055,-0.63239 24.3387,-11.45053 24.97109,-24.97108 z"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       id="path23"
+       sodipodi:nodetypes="cccccccccccccccccccc" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect21"
+       width="2.45"
+       height="18.483643"
+       x="236.33644"
+       y="357.96182" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="rect22"
+       width="2.4499969"
+       height="18.280893"
+       x="336.81815"
+       y="-275.26443"
+       transform="rotate(90)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect23"
+       width="2.4499969"
+       height="18.357424"
+       x="336.81815"
+       y="-217.7845"
+       transform="rotate(90)" />
+    <path
+       d="m -9.310344,392.09682 v 9.51983 c -7.16534,0.59827 -12.8508,6.28395 -13.44879,13.44931 h -9.52035 c 0.62858,-12.41583 10.55331,-22.34056 22.96914,-22.96914 z m 2.44998,0 c 12.41583,0.62858 22.34056,10.55331 22.96914,22.96914 h -9.52035 c -0.59799,-7.16536 -6.28345,-12.85104 -13.44879,-13.44931 z m -25.41912,25.41912 h 9.52035 c 0.59823,7.16516 6.28363,12.85056 13.44879,13.44879 v 9.51983 c -12.41564,-0.62855 -22.3403,-10.553 -22.96914,-22.96862 z m 38.86791,0 h 9.52035 c -0.62884,12.41562 -10.5535,22.34007 -22.96914,22.96862 v -9.51983 c 7.16516,-0.59823 12.85056,-6.28363 13.44879,-13.44879 z"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       id="path28"
+       sodipodi:nodetypes="cccccccccccccccccccc" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="circle10"
+       cx="237.43909"
+       cy="99.301979"
+       r="50.725002" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="circle11"
+       cx="237.43909"
+       cy="99.301979"
+       r="59.725002" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round;stroke-dasharray:none"
+       id="rect16"
+       width="150.59134"
+       height="139.21875"
+       x="160.64343"
+       y="28.055143" />
+    <path
+       id="path51"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       d="m -13.629117,-316.91382 a 59.725002,59.725002 0 0 0 -1.46399,0.0181 h -5.2e-4 l 0.40153,8.99325 a 50.725002,50.725002 0 0 1 1.06246,-0.0114 50.725002,50.725002 0 0 1 50.72507,50.72506 50.725002,50.725002 0 0 1 -0.008,0.90486 l 8.99377,0.40204 a 59.725002,59.725002 0 0 0 0.0145,-1.3069 59.725002,59.725002 0 0 0 -59.72504,-59.72503 z m -3.91191,0.12816 a 59.725002,59.725002 0 0 0 -55.81364,59.59687 59.725002,59.725002 0 0 0 0.007,0.92294 l 8.99635,-0.34468 a 50.725002,50.725002 0 0 1 -0.004,-0.57826 50.725002,50.725002 0 0 1 47.2152,-50.60362 h 5.2e-4 z m -46.72324,62.62356 -8.99532,0.34468 a 59.725002,59.725002 0 0 0 59.62995,56.35367 59.725002,59.725002 0 0 0 1.05937,-0.009 l -0.34727,-8.99583 a 50.725002,50.725002 0 0 1 -0.7121,0.005 50.725002,50.725002 0 0 1 -50.63463,-47.69838 z m 101.2486,0.32608 a 50.725002,50.725002 0 0 1 -47.45344,47.2736 l 0.34727,8.99531 a 59.725002,59.725002 0 0 0 56.0989,-55.86687 z" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="rect35"
+       width="2.4499969"
+       height="18.280893"
+       x="87.239494"
+       y="-305.57062"
+       transform="rotate(92.559377)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect38"
+       width="2.4499969"
+       height="18.357424"
+       x="106.95459"
+       y="-187.80977"
+       transform="rotate(87.806178)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect40"
+       width="2.45"
+       height="18.483643"
+       x="232.18927"
+       y="153.90547"
+       transform="rotate(-2.209935)" />
+    <path
+       d="m -14.854477,-292.89253 v 9.50743 c -13.52093,0.63216 -24.33944,11.45067 -24.9716,24.97159 h -9.50743 c 0.64394,-18.76903 15.70999,-33.83508 34.47903,-34.47902 z m 2.44998,0 c 18.7690403,0.64394 33.83509,15.70999 34.47903,34.47902 h -9.50794 c -0.63213,-13.52074 -11.4503497,-24.33918 -24.97109,-24.97159 z m -36.92901,36.929 h 9.50743 c 0.63242,13.52073 11.45086,24.33894 24.9716,24.97107 v 9.50743 c -18.76885,-0.64393 -33.83482,-15.70966 -34.47903,-34.4785 z m 61.9001,0 h 9.50794 c -0.64421,18.76884 -15.7101797,33.83457 -34.47903,34.4785 v -9.50743 c 13.5205503,-0.63239 24.3387,-11.45052 24.97109,-24.97107 z"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       id="path45"
+       sodipodi:nodetypes="cccccccccccccccccccc" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round;stroke-dasharray:none"
+       id="rect46"
+       width="150.59134"
+       height="139.21875"
+       x="-88.925117"
+       y="-326.79816" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect47"
+       width="2.45"
+       height="17.22156"
+       x="231.52304"
+       y="46.833973"
+       transform="rotate(-2.5574854)" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550002;stroke-linecap:round;stroke-dasharray:none"
+       id="circle51"
+       cx="237.98634"
+       cy="422.90454"
+       r="14.724999" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="circle52"
+       cx="237.98634"
+       cy="422.90454"
+       r="24.225" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect52"
+       width="1.45"
+       height="17.22156"
+       x="237.26131"
+       y="397.09714" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round;stroke-dasharray:none"
+       id="rect53"
+       width="59.450001"
+       height="59.450001"
+       x="208.26131"
+       y="391.54218" />
+    <path
+       id="path59"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       d="m -14.354497,-281.40281 a 24.225,24.225 0 0 0 -23.48901,23.489 h 9.50691 a 14.724999,14.724999 0 0 1 13.9821,-13.98208 z m 1.45004,0 v 9.50692 a 14.724999,14.724999 0 0 1 13.9820903,13.98208 h 9.5069097 a 24.225,24.225 0 0 0 -23.489,-23.489 z m -24.93905,24.93904 a 24.225,24.225 0 0 0 23.48901,23.48901 v -9.50692 a 14.724999,14.724999 0 0 1 -13.9821,-13.98209 z m 38.9211403,0 a 14.724999,14.724999 0 0 1 -13.9820903,13.98209 v 9.50692 a 24.225,24.225 0 0 0 23.489,-23.48901 z" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect54"
+       width="1.45"
+       height="18.483643"
+       x="237.26131"
+       y="430.65256" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="rect55"
+       width="1.449999"
+       height="18.280893"
+       x="422.17953"
+       y="-264.53915"
+       transform="rotate(90)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect56"
+       width="1.45"
+       height="18.357424"
+       x="422.17953"
+       y="-230.34242"
+       transform="rotate(90)" />
+    <path
+       id="path60"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       d="m -12.163034,41.160502 a 59.725002,59.725002 0 0 0 -1.46399,0.01809 h -5.2e-4 l 0.40153,8.99325 a 50.725002,50.725002 0 0 1 1.06246,-0.01137 50.725002,50.725002 0 0 1 50.72507,50.725068 50.725002,50.725002 0 0 1 -0.008,0.90486 l 8.99377,0.40204 a 59.725002,59.725002 0 0 0 0.0145,-1.3069 59.725002,59.725002 0 0 0 -59.72504,-59.725038 z m -3.91191,0.12816 a 59.725002,59.725002 0 0 0 -55.81364,59.596878 59.725002,59.725002 0 0 0 0.007,0.92294 l 8.99635,-0.34468 a 50.725002,50.725002 0 0 1 -0.004,-0.57826 50.725002,50.725002 0 0 1 47.2152,-50.603628 h 5.2e-4 z m -46.72324,62.623568 -8.99532,0.34468 a 59.725002,59.725002 0 0 0 59.62995,56.35368 59.725002,59.725002 0 0 0 1.05937,-0.009 l -0.34727,-8.99583 a 50.725002,50.725002 0 0 1 -0.7121,0.005 50.725002,50.725002 0 0 1 -50.63463,-47.69839 z m 101.2486,0.32608 a 50.725002,50.725002 0 0 1 -47.45344,47.27361 l 0.34727,8.99531 a 59.725002,59.725002 0 0 0 56.0989,-55.86688 z" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect2"
+       width="1.45"
+       height="18.483643"
+       x="248.95949"
+       y="253.65584"
+       transform="rotate(2.5803591)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect4"
+       width="1.449999"
+       height="18.357424"
+       x="241.69644"
+       y="-197.00392"
+       transform="rotate(87.36653)" />
+    <path
+       id="path21"
+       style="fill:none;stroke:#000000;stroke-width:0.549999;stroke-linecap:round"
+       d="m -14.353767,-304.90885 a 47.724998,47.724998 0 0 0 -47.00023,47.71956 47.724998,47.724998 0 0 0 0.0227,1.46761 l 8.99169,-0.41393 a 38.724998,38.724998 0 0 1 -0.0145,-1.05368 38.724998,38.724998 0 0 1 38.00026,-38.71856 z m 1.45004,0 v 9.001 a 38.724998,38.724998 0 0 1 37.99303,37.99354 h 9.00152 a 47.724998,47.724998 0 0 0 -46.99455,-46.99454 z m 37.99303,48.44458 a 38.724998,38.724998 0 0 1 -38.71805,37.99975 38.724998,38.724998 0 0 1 -0.98185,-0.0124 l -0.40515,8.99221 a 47.724998,47.724998 0 0 0 1.387,0.0202 47.724998,47.724998 0 0 0 47.71957,-46.99972 z m -77.3622,1.77715 -8.9917,0.41393 a 47.724998,47.724998 0 0 0 44.79985,44.7244 l 0.40514,-8.99221 a 38.724998,38.724998 0 0 1 -36.21329,-36.14612 z" />
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round"
+       id="path22"
+       cx="237.55818"
+       cy="-74.231918"
+       r="78.400002" />
+    <ellipse
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round"
+       id="ellipse22"
+       cx="237.55818"
+       cy="-74.231918"
+       rx="87.400002"
+       ry="87.399994" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect27"
+       width="1.45"
+       height="17.22156"
+       x="237.36238"
+       y="-163.62759" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect28"
+       width="1.45"
+       height="18.483643"
+       x="236.83321"
+       y="-1.4832871" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.550001;stroke-linecap:round;stroke-dasharray:none"
+       id="rect34"
+       width="1.449999"
+       height="18.280893"
+       x="-74.956947"
+       y="-329.26242"
+       transform="rotate(90)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.55;stroke-linecap:round;stroke-dasharray:none"
+       id="rect36"
+       width="1.449999"
+       height="18.357424"
+       x="-74.956947"
+       y="-165.94746"
+       transform="rotate(90)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round"
+       id="rect37"
+       width="214.68085"
+       height="207.75253"
+       x="125.55157"
+       y="-185.54709" />
+    <path
+       id="path43"
+       style="fill:none;stroke:#000000;stroke-width:0.2;stroke-linecap:round"
+       d="m -11.037474,-162.38438 a 87.400002,87.399994 0 0 0 -87.20139,86.674815 h 9.00048 a 78.400002,78.400002 0 0 1 78.20091,-77.674845 z m 1.45004,0.009 v 9.001 a 78.400002,78.400002 0 0 1 77.14206,77.665025 h 9.00049 a 87.400002,87.399994 0 0 0 -86.14255,-86.666025 z m -88.65143,88.116065 A 87.400002,87.399994 0 0 0 -11.566644,12.4124 V 3.4124304 a 78.400002,78.400002 0 0 1 -77.67174,-77.6717454 z m 165.79349,0 A 78.400002,78.400002 0 0 1 -10.116604,3.4124304 V 12.4124 a 87.400002,87.399994 0 0 0 86.67172,-86.671715 z" />
+  </g>
+</svg>
