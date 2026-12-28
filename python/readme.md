@@ -1,7 +1,7 @@
 ### Kóðasýnidæmi með MicroPython: 
 
 1. [Blink, while lykkja](Blink.py)       
-1. [Blink með boolean fyrir stöðu](led_state.py)  
+1. [Blink með LED á brauðbretti og boolean notkun](led_state.py)  
 1. [Print til að debugga](Print.py)     
 1. [Takki og Led með if else notkun](Takki_Led.py)   
 1. [Random og list notkun](Random.py)  
