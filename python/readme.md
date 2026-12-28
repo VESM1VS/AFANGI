@@ -1,6 +1,6 @@
 ### Kóðasýnidæmi með MicroPython: 
 
-1. `Blink.py`        _comments, variables, while loop_
+1. [`Blink.py`](/Blink.py)        _comments, variables, while loop_
 1. `led_state.py`    _boolean_
 1. `Print.py`        _Led á brauðbretti og print aðferð._
 1. `Takkar.py`       _Takkar, PULL_UP og PULL_DOWN, if, if not._
