@@ -2,7 +2,6 @@
 
 1. [Blink, while lykkja](Blink.py)       
 1. [Blink með LED á brauðbretti og boolean notkun](led_state.py)  
-1. [Print til að debugga](Print.py)     
 1. [Takki og Led með if else notkun](Takki_Led.py)   
 1. [Random og list notkun](Random.py)  
 1. [leds í lista og forlykkju notkun`](leds_list_for_loop.py) 
@@ -11,6 +10,7 @@
 
 
 <!--
+1. [Print til að debugga](Print.py)     
 1. [`Takkar.py`](Takkar.py)       _Takkar, PULL_UP og PULL_DOWN, if, if not._
 1. `ActiveBuzzer.py` _ActiveBuzzer og takki_
 1. `PassiveBuzzer_listi.py` _notar list, def og dictionary_
