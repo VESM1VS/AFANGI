@@ -1,13 +1,13 @@
 ### Kóðasýnidæmi með MicroPython: 
 
-1. [`Blink`](Blink.py)        _comments, variables, while loop_
-1. [`Blink með boolean`](led_state.py)    _boolean_
-1. [`Print`](Print.py)        _Led á brauðbretti og print aðferð._
-1. [`Takki og Led`](Takki_Led.py)    _Takki og led, if else._
-1. [`Random`](Random.py)  _list_
-1. [`leds í lista og forlykkja`](leds_list_for_loop.py) _forlykkja, list_
-1. [`NeoPixel.py`](NeoPixel.py) _8 x RGB Leds_
-1. [`PassiveBuzzer.py`](PassiveBusser.py) _notar PWM. Hægt að nota speaker í staðinn_
+1. [Blink með while lykkju](Blink.py)       
+1. [Blink með boolean notkun](led_state.py)  
+1. [Print til að debugga](Print.py)     
+1. [Takki og Led með if else notkun](Takki_Led.py)   
+1. [Random og list notkun](Random.py)  
+1. [leds í lista og forlykkju notkun`](leds_list_for_loop.py) 
+1. [NeoPixel](NeoPixel.py) 
+1. [PassiveBuzzer með PWM ](PassiveBusser.py)
 
 
 <!--
